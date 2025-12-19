@@ -1,0 +1,4 @@
+module CMinimp3 {
+    umbrella header "minimp3_umbrella.h"
+    export *
+}
